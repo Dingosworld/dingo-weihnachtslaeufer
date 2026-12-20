@@ -1,0 +1,102 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Christmas Walker",
+        "description": "A dachshund in a Santa hat, Santa Claus with his sack, a gnome, a moose or a little angel walks along the top bar now and then, on every dashboard and in the Companion app.",
+        "data": {
+          "figur": "Character",
+          "tempo": "Speed",
+          "pause_min": "Minimum pause",
+          "pause_max": "Maximum pause",
+          "start": "Active from",
+          "ende": "Active until (inclusive)",
+          "aktiv": "Enabled"
+        },
+        "data_description": {
+          "tempo": "How fast the character walks (pixels per second). 110 is a relaxed pace.",
+          "pause_min": "Shortest wait between two appearances.",
+          "pause_max": "Longest wait. A random value in between is used.",
+          "start": "The character appears from this day on.",
+          "ende": "The character appears up to and including this day."
+        }
+      }
+    },
+    "error": {
+      "pause_reihenfolge": "The maximum pause must be at least the minimum pause.",
+      "datum_reihenfolge": "The end date must not be before the start date."
+    },
+    "abort": {
+      "single_instance_allowed": "Christmas Walker is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Christmas Walker settings",
+        "data": {
+          "figur": "Character",
+          "tempo": "Speed",
+          "pause_min": "Minimum pause",
+          "pause_max": "Maximum pause",
+          "start": "Active from",
+          "ende": "Active until (inclusive)",
+          "aktiv": "Enabled"
+        },
+        "data_description": {
+          "tempo": "How fast the character walks (pixels per second). 110 is a relaxed pace.",
+          "pause_min": "Shortest wait between two appearances.",
+          "pause_max": "Longest wait. A random value in between is used.",
+          "start": "The character appears from this day on.",
+          "ende": "The character appears up to and including this day."
+        }
+      }
+    },
+    "error": {
+      "pause_reihenfolge": "The maximum pause must be at least the minimum pause.",
+      "datum_reihenfolge": "The end date must not be before the start date."
+    }
+  },
+  "selector": {
+    "figur": {
+      "options": {
+        "dackel": "Dachshund with Santa hat",
+        "weihnachtsmann": "Santa Claus with sack",
+          "wichtel": "Christmas gnome",
+          "elch": "Moose with scarf",
+          "engel": "Little angel",
+        "abwechselnd": "Alternating (random)"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "jetzt": { "name": "Walk now" }
+    },
+    "date": {
+      "start": { "name": "Active from" },
+      "ende": { "name": "Active until" }
+    },
+    "number": {
+      "tempo": { "name": "Speed" },
+      "pause_min": { "name": "Minimum pause" },
+      "pause_max": { "name": "Maximum pause" }
+    },
+    "select": {
+      "figur": {
+        "name": "Character",
+        "state": {
+          "dackel": "Dachshund with Santa hat",
+          "weihnachtsmann": "Santa Claus with sack",
+          "wichtel": "Christmas gnome",
+          "elch": "Moose with scarf",
+          "engel": "Little angel",
+          "abwechselnd": "Alternating (random)"
+        }
+      }
+    },
+    "switch": {
+      "aktiv": { "name": "Enabled" }
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Weihnachtsläufer einrichten",
+        "description": "Ein Dackel mit Weihnachtsmütze, der Weihnachtsmann mit Sack, ein Wichtel, ein Elch oder ein Engelchen läuft ab und zu oben durch die Kopfleiste, auf allen Dashboards und in der Companion-App.",
+        "data": {
+          "figur": "Figur",
+          "tempo": "Tempo",
+          "pause_min": "Pause mindestens",
+          "pause_max": "Pause höchstens",
+          "start": "Aktiv ab",
+          "ende": "Aktiv bis einschließlich",
+          "aktiv": "Eingeschaltet"
+        },
+        "data_description": {
+          "tempo": "Wie schnell die Figur läuft (Bildpunkte pro Sekunde). 110 ist gemütlich.",
+          "pause_min": "Kürzeste Wartezeit zwischen zwei Auftritten.",
+          "pause_max": "Längste Wartezeit. Dazwischen wird zufällig gewählt.",
+          "start": "Ab diesem Tag kommt die Figur.",
+          "ende": "Bis einschließlich zu diesem Tag kommt die Figur."
+        }
+      }
+    },
+    "error": {
+      "pause_reihenfolge": "„Pause höchstens“ muss mindestens so groß sein wie „Pause mindestens“.",
+      "datum_reihenfolge": "Das Enddatum darf nicht vor dem Startdatum liegen."
+    },
+    "abort": {
+      "single_instance_allowed": "Weihnachtsläufer ist schon eingerichtet."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Weihnachtsläufer einstellen",
+        "data": {
+          "figur": "Figur",
+          "tempo": "Tempo",
+          "pause_min": "Pause mindestens",
+          "pause_max": "Pause höchstens",
+          "start": "Aktiv ab",
+          "ende": "Aktiv bis einschließlich",
+          "aktiv": "Eingeschaltet"
+        },
+        "data_description": {
+          "tempo": "Wie schnell die Figur läuft (Bildpunkte pro Sekunde). 110 ist gemütlich.",
+          "pause_min": "Kürzeste Wartezeit zwischen zwei Auftritten.",
+          "pause_max": "Längste Wartezeit. Dazwischen wird zufällig gewählt.",
+          "start": "Ab diesem Tag kommt die Figur.",
+          "ende": "Bis einschließlich zu diesem Tag kommt die Figur."
+        }
+      }
+    },
+    "error": {
+      "pause_reihenfolge": "„Pause höchstens“ muss mindestens so groß sein wie „Pause mindestens“.",
+      "datum_reihenfolge": "Das Enddatum darf nicht vor dem Startdatum liegen."
+    }
+  },
+  "selector": {
+    "figur": {
+      "options": {
+        "dackel": "Dackel mit Mütze",
+        "weihnachtsmann": "Weihnachtsmann mit Sack",
+          "wichtel": "Weihnachtswichtel",
+          "elch": "Elch mit Schal",
+          "engel": "Engelchen",
+        "abwechselnd": "Abwechselnd (zufällig)"
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "jetzt": { "name": "Jetzt loslaufen" }
+    },
+    "date": {
+      "start": { "name": "Aktiv ab" },
+      "ende": { "name": "Aktiv bis" }
+    },
+    "number": {
+      "tempo": { "name": "Tempo" },
+      "pause_min": { "name": "Pause mindestens" },
+      "pause_max": { "name": "Pause höchstens" }
+    },
+    "select": {
+      "figur": {
+        "name": "Figur",
+        "state": {
+          "dackel": "Dackel mit Mütze",
+          "weihnachtsmann": "Weihnachtsmann mit Sack",
+          "wichtel": "Weihnachtswichtel",
+          "elch": "Elch mit Schal",
+          "engel": "Engelchen",
+          "abwechselnd": "Abwechselnd (zufällig)"
+        }
+      }
+    },
+    "switch": {
+      "aktiv": { "name": "Eingeschaltet" }
+    }
+  }
+}

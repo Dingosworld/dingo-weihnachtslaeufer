@@ -1,0 +1,35 @@
+{
+  "entity": {
+    "button": {
+      "jetzt": { "default": "mdi:run-fast" }
+    },
+    "date": {
+      "start": { "default": "mdi:calendar-start" },
+      "ende": { "default": "mdi:calendar-end" }
+    },
+    "number": {
+      "tempo": { "default": "mdi:speedometer" },
+      "pause_min": { "default": "mdi:timer-sand" },
+      "pause_max": { "default": "mdi:timer-sand-complete" }
+    },
+    "select": {
+      "figur": {
+        "default": "mdi:dog-side",
+        "state": {
+          "dackel": "mdi:dog-side",
+          "weihnachtsmann": "mdi:gift",
+          "wichtel": "mdi:pine-tree",
+          "elch": "mdi:deer",
+          "engel": "mdi:star-shooting",
+          "abwechselnd": "mdi:shuffle-variant"
+        }
+      }
+    },
+    "switch": {
+      "aktiv": {
+        "default": "mdi:pine-tree",
+        "state": { "off": "mdi:sleep" }
+      }
+    }
+  }
+}
