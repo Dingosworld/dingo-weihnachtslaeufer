@@ -115,7 +115,7 @@ class WeihnachtslaeuferConfigFlow(ConfigFlow, domain=DOMAIN):
             daten, fehler = _pruefen(user_input)
             if not fehler:
                 return self.async_create_entry(
-                    title="Weihnachtsläufer", data={}, options=daten
+                    title="Dingo Weihnachtsläufer", data={}, options=daten
                 )
         return self.async_show_form(
             step_id="user",

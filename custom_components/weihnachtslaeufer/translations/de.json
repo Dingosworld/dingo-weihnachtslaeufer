@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Weihnachtsläufer einrichten",
+        "title": "Dingo Weihnachtsläufer einrichten",
         "description": "Ein Dackel mit Weihnachtsmütze, der Weihnachtsmann mit Sack, ein Wichtel, ein Elch oder ein Engelchen läuft ab und zu oben durch die Kopfleiste, auf allen Dashboards und in der Companion-App.",
         "data": {
           "figur": "Figur",
@@ -27,13 +27,13 @@
       "datum_reihenfolge": "Das Enddatum darf nicht vor dem Startdatum liegen."
     },
     "abort": {
-      "single_instance_allowed": "Weihnachtsläufer ist schon eingerichtet."
+      "single_instance_allowed": "Dingo Weihnachtsläufer ist schon eingerichtet."
     }
   },
   "options": {
     "step": {
       "init": {
-        "title": "Weihnachtsläufer einstellen",
+        "title": "Dingo Weihnachtsläufer einstellen",
         "data": {
           "figur": "Figur",
           "tempo": "Tempo",

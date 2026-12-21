@@ -26,8 +26,8 @@ class LaeuferEntity(Entity):
         self._attr_translation_key = key
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, entry.entry_id)},
-            name="Weihnachtsläufer",
-            manufacturer="Weihnachtsläufer",
+            name="Dingo Weihnachtsläufer",
+            manufacturer="Dingosworld",
             model="Kopfleisten-Läufer",
             sw_version=VERSION,
             entry_type=DeviceEntryType.SERVICE,

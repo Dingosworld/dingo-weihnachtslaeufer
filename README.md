@@ -1,6 +1,6 @@
-# 🎄 Weihnachtsläufer für Home Assistant
+# 🎄 Dingo Weihnachtsläufer für Home Assistant
 
-![Vorschau: Weihnachtsläufer in der Home-Assistant-Kopfleiste am PC und in der Companion-App](https://raw.githubusercontent.com/Dingosworld/weihnachtslaeufer/main/docs/vorschau.png)
+![Vorschau: Dingo Weihnachtsläufer in der Home-Assistant-Kopfleiste am PC und in der Companion-App](https://raw.githubusercontent.com/Dingosworld/weihnachtslaeufer/main/docs/vorschau.png)
 
 Ein Dackel mit Weihnachtsmütze, der Weihnachtsmann mit Geschenkesack, ein Weihnachtswichtel, ein Elch mit Schal oder ein Engelchen läuft ab und zu oben durch die Kopfleiste von Home Assistant.
 Das klappt auf allen Dashboards, im Browser und in der Companion-App, und auch für Benutzer ohne Admin-Rechte.
@@ -22,9 +22,9 @@ Das klappt auf allen Dashboards, im Browser und in der Companion-App, und auch f
 
 1. HACS öffnen → oben rechts **⋮** → **Benutzerdefinierte Repositories**
 2. Repository: `https://github.com/Dingosworld/weihnachtslaeufer`, Typ: **Integration** → **Hinzufügen**
-3. „Weihnachtsläufer“ suchen und **Herunterladen**
+3. „Dingo Weihnachtsläufer“ suchen und **Herunterladen**
 4. Home Assistant **neu starten**
-5. **Einstellungen → Geräte & Dienste → Integration hinzufügen → Weihnachtsläufer**
+5. **Einstellungen → Geräte & Dienste → Integration hinzufügen → Dingo Weihnachtsläufer**
 6. Browser einmal neu laden (Strg+F5). In der Companion-App die App einmal ganz schließen und neu öffnen.
 
 ## Manuelle Installation
@@ -35,8 +35,8 @@ Den Ordner `custom_components/weihnachtslaeufer` nach `/config/custom_components
 
 Alles geht auf zwei Wegen:
 
-- **Einstellungen → Geräte & Dienste → Weihnachtsläufer → Konfigurieren:** ein Formular mit allen Einstellungen
-- **Gerät „Weihnachtsläufer“:** jede Einstellung ist eine eigene Entität und kann auf jedes Dashboard gelegt oder per Automation geändert werden
+- **Einstellungen → Geräte & Dienste → Dingo Weihnachtsläufer → Konfigurieren:** ein Formular mit allen Einstellungen
+- **Gerät „Dingo Weihnachtsläufer“:** jede Einstellung ist eine eigene Entität und kann auf jedes Dashboard gelegt oder per Automation geändert werden
 
 | Entität | Bedeutung |
 |---|---|
@@ -54,7 +54,7 @@ Die genauen Entitäts-IDs können je nach Sprache abweichen.
 
 ```yaml
 type: entities
-title: Weihnachtsläufer
+title: Dingo Weihnachtsläufer
 entities:
   - entity: switch.weihnachtslaufer_eingeschaltet
   - entity: select.weihnachtslaufer_figur

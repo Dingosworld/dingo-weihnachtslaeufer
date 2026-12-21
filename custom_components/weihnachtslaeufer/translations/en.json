@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Set up Christmas Walker",
+        "title": "Set up Dingo Christmas Walker",
         "description": "A dachshund in a Santa hat, Santa Claus with his sack, a gnome, a moose or a little angel walks along the top bar now and then, on every dashboard and in the Companion app.",
         "data": {
           "figur": "Character",
@@ -27,13 +27,13 @@
       "datum_reihenfolge": "The end date must not be before the start date."
     },
     "abort": {
-      "single_instance_allowed": "Christmas Walker is already set up."
+      "single_instance_allowed": "Dingo Christmas Walker is already set up."
     }
   },
   "options": {
     "step": {
       "init": {
-        "title": "Christmas Walker settings",
+        "title": "Dingo Christmas Walker settings",
         "data": {
           "figur": "Character",
           "tempo": "Speed",
