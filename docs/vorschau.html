@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Weihnachtsläufer – Vorschau</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; width: 1400px; padding: 36px 40px 40px; font-family: "Segoe UI", Roboto, sans-serif;
+         background: linear-gradient(160deg, #0f2a3d 0%, #173f2f 100%); color: #fff; }
+  h1 { margin: 0 0 4px; font-size: 34px; letter-spacing: .3px; }
+  .sub { margin: 0 0 26px; font-size: 17px; color: #cfe3ea; }
+  .reihe { display: flex; gap: 32px; align-items: flex-start; }
+  .label { font-size: 14px; color: #a9c7d2; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 1px; }
+
+  /* PC-Ansicht */
+  .pc { width: 960px; border-radius: 12px; overflow: hidden; background: #fafafa; box-shadow: 0 12px 40px rgba(0,0,0,.45); }
+  .chrome { height: 30px; background: #dee1e6; display: flex; align-items: center; gap: 7px; padding: 0 12px; }
+  .chrome i { width: 11px; height: 11px; border-radius: 50%; background: #ff5f57; display: block; }
+  .chrome i:nth-child(2) { background: #febc2e; } .chrome i:nth-child(3) { background: #28c840; }
+  .app { display: flex; height: 470px; }
+  .side { width: 210px; background: #fff; border-right: 1px solid #e0e0e0; color: #212121; }
+  .side .kopf { height: 56px; display: flex; align-items: center; padding: 0 18px; font-size: 19px; border-bottom: 1px solid #e0e0e0; }
+  .side .item { padding: 11px 18px; font-size: 14px; color: #444; display: flex; gap: 12px; align-items: center; }
+  .side .item b { width: 18px; height: 18px; border-radius: 4px; background: #9e9e9e; display: block; }
+  .side .item.akt { background: #e1f5fe; color: #0288d1; } .side .item.akt b { background: #03a9f4; }
+  .main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  .leiste { position: relative; height: 56px; background: #03a9f4; color: #fff; display: flex; align-items: center; padding: 0 18px; font-size: 20px; overflow: hidden; }
+  .tabs { background: #03a9f4; color: #e1f5fe; display: flex; gap: 26px; padding: 0 18px 10px; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; }
+  .tabs span:first-child { color: #fff; border-bottom: 2px solid #fff; padding-bottom: 6px; }
+  .karten { padding: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .karte { background: #fff; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.15); padding: 14px 16px; color: #212121; }
+  .karte h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
+  .karte .wert { font-size: 28px; font-weight: 300; }
+  .karte .zeile { display: flex; justify-content: space-between; font-size: 13px; color: #555; padding: 4px 0; }
+  .karte .an { color: #f9a825; }
+
+  /* Handy-Ansicht (dunkel) */
+  .handy { width: 330px; height: 560px; border-radius: 38px; background: #111; padding: 12px; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+  .screen { width: 100%; height: 100%; border-radius: 28px; overflow: hidden; background: #111418; display: flex; flex-direction: column; }
+  .status { height: 30px; display: flex; justify-content: space-between; align-items: center; padding: 0 22px; font-size: 12px; color: #ddd; }
+  .leiste.dunkel { background: #1c2127; font-size: 18px; color: #eee; }
+  .kachel { margin: 10px 12px 0; background: #1f252c; border-radius: 14px; padding: 12px 14px; color: #e6e6e6; font-size: 13px; }
+  .kachel .wert { font-size: 24px; font-weight: 300; }
+
+  /* Figuren */
+  .fig { position: absolute; bottom: 1px; }
+  .fig svg { width: 100%; height: 100%; overflow: visible; }
+  .fig.links svg { transform: scaleX(-1); }
+
+  /* Einstellungen */
+  .einst { width: 960px; margin-top: 28px; display: flex; gap: 16px; }
+  .chip { flex: 1; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 12px 14px; }
+  .chip b { display: block; font-size: 13px; color: #a9c7d2; font-weight: 500; margin-bottom: 4px; }
+  .chip span { font-size: 15px; }
+  .figurenliste { width: 330px; margin-top: 28px; }
+</style></head>
+<body>
+  <h1>🎄 Weihnachtsläufer für Home Assistant</h1>
+  <p class="sub">Ab und zu läuft eine Weihnachtsfigur oben durch die Kopfleiste, auf jedem Dashboard, im Browser und in der Companion-App.</p>
+
+  <div class="reihe">
+    <div>
+      <p class="label">Am PC (Browser)</p>
+      <div class="pc">
+        <div class="chrome"><i></i><i></i><i></i></div>
+        <div class="app">
+          <div class="side">
+            <div class="kopf">Home Assistant</div>
+            <div class="item akt"><b></b>Home 2.0</div>
+            <div class="item"><b></b>Karte</div>
+            <div class="item"><b></b>Energie</div>
+            <div class="item"><b></b>Verlauf</div>
+            <div class="item"><b></b>Medien</div>
+            <div class="item"><b></b>Einstellungen</div>
+          </div>
+          <div class="main">
+            <div class="leiste" id="leiste-pc">Home 2.0</div>
+            <div class="tabs"><span>Startseite</span><span>Beleuchtung</span><span>Raumklima</span><span>Sicherheit</span></div>
+            <div class="karten">
+              <div class="karte"><h3>Wohnzimmer</h3><div class="wert">21,4 °C</div><div class="zeile"><span>Luftfeuchte</span><span>46 %</span></div></div>
+              <div class="karte"><h3>Wetter</h3><div class="wert">2 °C ❄️</div><div class="zeile"><span>Heute</span><span>Schneefall</span></div></div>
+              <div class="karte"><h3>Weihnachtsbeleuchtung</h3><div class="zeile"><span>Tannenbaum</span><span class="an">an</span></div><div class="zeile"><span>Vorgarten</span><span class="an">an</span></div><div class="zeile"><span>Garten</span><span>aus</span></div></div>
+              <div class="karte"><h3>Haustür</h3><div class="wert">Verriegelt</div></div>
+              <div class="karte"><h3>Müll</h3><div class="zeile"><span>Gelber Sack</span><span>Mi</span></div><div class="zeile"><span>Restmüll</span><span>Fr</span></div></div>
+              <div class="karte"><h3>Energie heute</h3><div class="wert">8,7 kWh</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="einst">
+        <div class="chip" style="flex:2.2"><b>Figur</b><span>Dackel, Weihnachtsmann, Wichtel, Elch, Engelchen oder abwechselnd</span></div>
+        <div class="chip"><b>Tempo</b><span>30–400 px/s</span></div>
+        <div class="chip"><b>Wie oft</b><span>alle 3 bis 8 Min.</span></div>
+        <div class="chip"><b>Zeitraum</b><span>01.12. – 26.12.</span></div>
+        <div class="chip"><b>Extra</b><span>Knopf „Jetzt loslaufen“</span></div>
+      </div>
+    </div>
+
+    <div>
+      <p class="label">In der Companion-App</p>
+      <div class="handy"><div class="screen">
+        <div class="status"><span>18:24</span><span>▮▮▮ 5G 🔋</span></div>
+        <div class="leiste dunkel" id="leiste-handy">Home 3.0</div>
+        <div class="kachel"><div>Wohnzimmer</div><div class="wert">21,4 °C</div></div>
+        <div class="kachel"><div>Weihnachtsbaum</div><div class="wert" style="color:#ffca28">An</div></div>
+        <div class="kachel"><div>Haustür</div><div class="wert">Verriegelt</div></div>
+        <div class="kachel"><div>Heute</div><div>Plätzchen backen 🍪</div></div>
+      </div></div>
+    </div>
+  </div>
+
+  <script src="../custom_components/weihnachtslaeufer/frontend/weihnachtslaeufer.js"></script>
+  <script>
+    const MASSE = { dackel: [84, 51], weihnachtsmann: [46, 53], wichtel: [38, 50], elch: [70, 54], engel: [46, 54] };
+    function setze(leisteId, name, x, links) {
+      const l = document.getElementById(leisteId);
+      const d = document.createElement("div");
+      d.className = "fig" + (links ? " links" : "");
+      d.style.left = x + "px";
+      d.style.width = MASSE[name][0] + "px";
+      d.style.height = MASSE[name][1] + "px";
+      d.innerHTML = weihnachtslaeufer._svg(name);
+      l.appendChild(d);
+    }
+    setze("leiste-pc", "engel", 170, false);
+    setze("leiste-pc", "wichtel", 270, false);
+    setze("leiste-pc", "weihnachtsmann", 345, false);
+    setze("leiste-pc", "dackel", 430, false);
+    setze("leiste-pc", "elch", 640, true);
+    setze("leiste-handy", "dackel", 160, false);
+  </script>
+</body></html>

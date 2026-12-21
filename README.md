@@ -1,5 +1,7 @@
 # 🎄 Weihnachtsläufer für Home Assistant
 
+![Vorschau: Weihnachtsläufer in der Home-Assistant-Kopfleiste am PC und in der Companion-App](https://raw.githubusercontent.com/Dingosworld/weihnachtslaeufer/main/docs/vorschau.png)
+
 Ein Dackel mit Weihnachtsmütze, der Weihnachtsmann mit Geschenkesack, ein Weihnachtswichtel, ein Elch mit Schal oder ein Engelchen läuft ab und zu oben durch die Kopfleiste von Home Assistant.
 Das klappt auf allen Dashboards, im Browser und in der Companion-App, und auch für Benutzer ohne Admin-Rechte.
 
