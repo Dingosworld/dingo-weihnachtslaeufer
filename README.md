@@ -1,6 +1,9 @@
 # 🎄 Dingo Weihnachtsläufer für Home Assistant
 
-![Vorschau: Dingo Weihnachtsläufer in der Home-Assistant-Kopfleiste am PC und in der Companion-App](https://raw.githubusercontent.com/Dingosworld/weihnachtslaeufer/main/docs/vorschau.png)
+> Hieß bis Version 1.0.2 „Weihnachtsläufer“. Beim Umstieg richtest du die Integration einmal neu ein, die Entitäts-IDs beginnen jetzt mit `dingo_weihnachtslaufer_`.
+> Formerly "Weihnachtsläufer" (up to 1.0.2). When switching, set up the integration again; entity IDs now start with `dingo_weihnachtslaufer_`.
+
+![Vorschau: Dingo Weihnachtsläufer in der Home-Assistant-Kopfleiste am PC und in der Companion-App](https://raw.githubusercontent.com/Dingosworld/dingo-weihnachtslaeufer/main/docs/vorschau.png)
 
 Ein Dackel mit Weihnachtsmütze, der Weihnachtsmann mit Geschenkesack, ein Weihnachtswichtel, ein Elch mit Schal oder ein Engelchen läuft ab und zu oben durch die Kopfleiste von Home Assistant.
 Das klappt auf allen Dashboards, im Browser und in der Companion-App, und auch für Benutzer ohne Admin-Rechte.
@@ -21,7 +24,7 @@ Das klappt auf allen Dashboards, im Browser und in der Companion-App, und auch f
 ## Installation über HACS
 
 1. HACS öffnen → oben rechts **⋮** → **Benutzerdefinierte Repositories**
-2. Repository: `https://github.com/Dingosworld/weihnachtslaeufer`, Typ: **Integration** → **Hinzufügen**
+2. Repository: `https://github.com/Dingosworld/dingo-weihnachtslaeufer`, Typ: **Integration** → **Hinzufügen**
 3. „Dingo Weihnachtsläufer“ suchen und **Herunterladen**
 4. Home Assistant **neu starten**
 5. **Einstellungen → Geräte & Dienste → Integration hinzufügen → Dingo Weihnachtsläufer**
@@ -29,7 +32,7 @@ Das klappt auf allen Dashboards, im Browser und in der Companion-App, und auch f
 
 ## Manuelle Installation
 
-Den Ordner `custom_components/weihnachtslaeufer` nach `/config/custom_components/` kopieren, Home Assistant neu starten und die Integration hinzufügen.
+Den Ordner `custom_components/dingo_weihnachtslaeufer` nach `/config/custom_components/` kopieren, Home Assistant neu starten und die Integration hinzufügen.
 
 ## Einstellen
 
@@ -40,13 +43,13 @@ Alles geht auf zwei Wegen:
 
 | Entität | Bedeutung |
 |---|---|
-| `switch.weihnachtslaufer_eingeschaltet` | an/aus |
-| `select.weihnachtslaufer_figur` | Dackel, Weihnachtsmann, Wichtel, Elch, Engelchen oder abwechselnd |
-| `number.weihnachtslaufer_tempo` | Tempo in Bildpunkten pro Sekunde (30–400) |
-| `number.weihnachtslaufer_pause_mindestens` | kürzeste Pause in Minuten |
-| `number.weihnachtslaufer_pause_hochstens` | längste Pause in Minuten |
-| `date.weihnachtslaufer_aktiv_ab` / `date.weihnachtslaufer_aktiv_bis` | Zeitraum |
-| `button.weihnachtslaufer_jetzt_loslaufen` | sofort loslaufen |
+| `switch.dingo_weihnachtslaufer_eingeschaltet` | an/aus |
+| `select.dingo_weihnachtslaufer_figur` | Dackel, Weihnachtsmann, Wichtel, Elch, Engelchen oder abwechselnd |
+| `number.dingo_weihnachtslaufer_tempo` | Tempo in Bildpunkten pro Sekunde (30–400) |
+| `number.dingo_weihnachtslaufer_pause_mindestens` | kürzeste Pause in Minuten |
+| `number.dingo_weihnachtslaufer_pause_hochstens` | längste Pause in Minuten |
+| `date.dingo_weihnachtslaufer_aktiv_ab` / `date.dingo_weihnachtslaufer_aktiv_bis` | Zeitraum |
+| `button.dingo_weihnachtslaufer_jetzt_loslaufen` | sofort loslaufen |
 
 Die genauen Entitäts-IDs können je nach Sprache abweichen.
 
@@ -56,14 +59,14 @@ Die genauen Entitäts-IDs können je nach Sprache abweichen.
 type: entities
 title: Dingo Weihnachtsläufer
 entities:
-  - entity: switch.weihnachtslaufer_eingeschaltet
-  - entity: select.weihnachtslaufer_figur
-  - entity: number.weihnachtslaufer_tempo
-  - entity: number.weihnachtslaufer_pause_mindestens
-  - entity: number.weihnachtslaufer_pause_hochstens
-  - entity: date.weihnachtslaufer_aktiv_ab
-  - entity: date.weihnachtslaufer_aktiv_bis
-  - entity: button.weihnachtslaufer_jetzt_loslaufen
+  - entity: switch.dingo_weihnachtslaufer_eingeschaltet
+  - entity: select.dingo_weihnachtslaufer_figur
+  - entity: number.dingo_weihnachtslaufer_tempo
+  - entity: number.dingo_weihnachtslaufer_pause_mindestens
+  - entity: number.dingo_weihnachtslaufer_pause_hochstens
+  - entity: date.dingo_weihnachtslaufer_aktiv_ab
+  - entity: date.dingo_weihnachtslaufer_aktiv_bis
+  - entity: button.dingo_weihnachtslaufer_jetzt_loslaufen
 ```
 
 ## Testen
@@ -71,11 +74,11 @@ entities:
 In der Browser-Konsole (F12):
 
 ```js
-weihnachtslaeufer.lauf("dackel")
-weihnachtslaeufer.lauf("weihnachtsmann")
-weihnachtslaeufer.lauf("wichtel")
-weihnachtslaeufer.lauf("elch")
-weihnachtslaeufer.lauf("engel")
+dingoWeihnachtslaeufer.lauf("dackel")
+dingoWeihnachtslaeufer.lauf("weihnachtsmann")
+dingoWeihnachtslaeufer.lauf("wichtel")
+dingoWeihnachtslaeufer.lauf("elch")
+dingoWeihnachtslaeufer.lauf("engel")
 ```
 
 ## Wie es funktioniert

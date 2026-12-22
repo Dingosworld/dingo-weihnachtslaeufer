@@ -1,15 +1,16 @@
-"""Konstanten für Weihnachtsläufer."""
+"""Konstanten für Dingo Weihnachtsläufer."""
 
 from __future__ import annotations
 
 from datetime import date
 
-DOMAIN = "weihnachtslaeufer"
-VERSION = "1.0.2"
+DOMAIN = "dingo_weihnachtslaeufer"
+VERSION = "1.1.0"
 
 SIGNAL_UPDATE = f"{DOMAIN}_update"
 
-FRONTEND_URL = f"/{DOMAIN}/{DOMAIN}.js"
+FRONTEND_FILE = "dingo-weihnachtslaeufer.js"
+FRONTEND_URL = f"/{DOMAIN}/{FRONTEND_FILE}"
 
 CONF_FIGUR = "figur"
 CONF_TEMPO = "tempo"

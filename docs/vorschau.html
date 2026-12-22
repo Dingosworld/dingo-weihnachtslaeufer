@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><title>Weihnachtsläufer – Vorschau</title>
+<html lang="de"><head><meta charset="utf-8"><title>Dingo Weihnachtsläufer – Vorschau</title>
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; width: 1400px; padding: 36px 40px 40px; font-family: "Segoe UI", Roboto, sans-serif;
@@ -52,7 +52,7 @@
   .figurenliste { width: 330px; margin-top: 28px; }
 </style></head>
 <body>
-  <h1>🎄 Weihnachtsläufer für Home Assistant</h1>
+  <h1>🎄 Dingo Weihnachtsläufer für Home Assistant</h1>
   <p class="sub">Ab und zu läuft eine Weihnachtsfigur oben durch die Kopfleiste, auf jedem Dashboard, im Browser und in der Companion-App.</p>
 
   <div class="reihe">
@@ -106,7 +106,7 @@
     </div>
   </div>
 
-  <script src="../custom_components/weihnachtslaeufer/frontend/weihnachtslaeufer.js"></script>
+  <script src="../custom_components/dingo_weihnachtslaeufer/frontend/dingo-weihnachtslaeufer.js"></script>
   <script>
     const MASSE = { dackel: [84, 51], weihnachtsmann: [46, 53], wichtel: [38, 50], elch: [70, 54], engel: [46, 54] };
     function setze(leisteId, name, x, links) {
@@ -116,7 +116,7 @@
       d.style.left = x + "px";
       d.style.width = MASSE[name][0] + "px";
       d.style.height = MASSE[name][1] + "px";
-      d.innerHTML = weihnachtslaeufer._svg(name);
+      d.innerHTML = dingoWeihnachtslaeufer._svg(name);
       l.appendChild(d);
     }
     setze("leiste-pc", "engel", 170, false);

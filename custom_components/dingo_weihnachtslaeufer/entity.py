@@ -1,4 +1,4 @@
-"""Gemeinsame Basis für alle Entitäten von Weihnachtsläufer."""
+"""Gemeinsame Basis für alle Entitäten von Dingo Weihnachtsläufer."""
 
 from __future__ import annotations
 

@@ -1,14 +1,14 @@
 {
-  "domain": "weihnachtslaeufer",
+  "domain": "dingo_weihnachtslaeufer",
   "name": "Dingo Weihnachtsläufer",
   "codeowners": ["@Dingosworld"],
   "config_flow": true,
   "dependencies": ["frontend", "http", "websocket_api"],
-  "documentation": "https://github.com/Dingosworld/weihnachtslaeufer",
+  "documentation": "https://github.com/Dingosworld/dingo-weihnachtslaeufer",
   "integration_type": "service",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/Dingosworld/weihnachtslaeufer/issues",
+  "issue_tracker": "https://github.com/Dingosworld/dingo-weihnachtslaeufer/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "1.0.2"
+  "version": "1.1.0"
 }

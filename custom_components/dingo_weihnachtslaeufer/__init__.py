@@ -1,4 +1,4 @@
-"""Weihnachtsläufer: ein Dackel mit Mütze oder der Weihnachtsmann läuft durch die Kopfleiste."""
+"""Dingo Weihnachtsläufer: ein Dackel mit Mütze oder der Weihnachtsmann läuft durch die Kopfleiste."""
 
 from __future__ import annotations
 
@@ -24,6 +24,7 @@ from .const import (
     CONF_ENDE,
     CONF_START,
     DOMAIN,
+    FRONTEND_FILE,
     FRONTEND_URL,
     SIGNAL_UPDATE,
     VERSION,
@@ -99,7 +100,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         [
             StaticPathConfig(
                 FRONTEND_URL,
-                str(Path(__file__).parent / "frontend" / f"{DOMAIN}.js"),
+                str(Path(__file__).parent / "frontend" / FRONTEND_FILE),
                 False,
             )
         ]

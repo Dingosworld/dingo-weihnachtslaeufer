@@ -1,10 +1,10 @@
-// Weihnachtsläufer – Frontend
+// Dingo Weihnachtsläufer – Frontend
 // Ein Dackel mit Mütze oder der Weihnachtsmann mit Sack läuft ab und zu oben durch die Kopfleiste.
-// Die Einstellungen kommen live aus der Integration (Websocket "weihnachtslaeufer/subscribe").
-// Zum Testen in der Browser-Konsole: weihnachtslaeufer.lauf("dackel") oder weihnachtslaeufer.lauf("weihnachtsmann")
+// Die Einstellungen kommen live aus der Integration (Websocket "dingo_weihnachtslaeufer/subscribe").
+// Zum Testen in der Browser-Konsole: dingoWeihnachtslaeufer.lauf("dackel") oder dingoWeihnachtslaeufer.lauf("weihnachtsmann")
 (() => {
-  if (window.__weihnachtslaeufer) return;
-  window.__weihnachtslaeufer = true;
+  if (window.__dingoWeihnachtslaeufer) return;
+  window.__dingoWeihnachtslaeufer = true;
 
   const ERSTER_LAUF = 15 * 1000; // erster Auftritt 15 s nach dem Öffnen
   const NEU_PRUEFEN = 10 * 60 * 1000; // außerhalb des Zeitraums alle 10 min nachsehen
@@ -327,9 +327,9 @@
       const conn = document.querySelector("home-assistant")?.hass?.connection;
       if (conn) {
         try {
-          await conn.subscribeMessage(nachricht, { type: "weihnachtslaeufer/subscribe" });
+          await conn.subscribeMessage(nachricht, { type: "dingo_weihnachtslaeufer/subscribe" });
         } catch (err) {
-          console.warn("Weihnachtsläufer: Verbindung fehlgeschlagen", err);
+          console.warn("Dingo Weihnachtsläufer: Verbindung fehlgeschlagen", err);
         }
         return;
       }
@@ -338,7 +338,7 @@
   }
 
   // Für Tests in der Konsole
-  window.weihnachtslaeufer = {
+  window.dingoWeihnachtslaeufer = {
     lauf: (welche) => lauf(welche, true),
     figuren: Object.keys(FIGUREN),
     _svg: (name) => FIGUREN[name]?.svg,

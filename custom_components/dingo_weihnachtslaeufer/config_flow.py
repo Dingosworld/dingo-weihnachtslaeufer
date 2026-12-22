@@ -1,4 +1,4 @@
-"""Einrichtung und Einstellungen für Weihnachtsläufer."""
+"""Einrichtung und Einstellungen für Dingo Weihnachtsläufer."""
 
 from __future__ import annotations
 
@@ -102,7 +102,7 @@ def _pruefen(user_input: dict[str, Any]) -> tuple[dict[str, Any], dict[str, str]
     return daten, fehler
 
 
-class WeihnachtslaeuferConfigFlow(ConfigFlow, domain=DOMAIN):
+class DingoWeihnachtslaeuferConfigFlow(ConfigFlow, domain=DOMAIN):
     """Erste Einrichtung."""
 
     VERSION = 1
@@ -128,10 +128,10 @@ class WeihnachtslaeuferConfigFlow(ConfigFlow, domain=DOMAIN):
     @staticmethod
     @callback
     def async_get_options_flow(config_entry: ConfigEntry) -> OptionsFlow:
-        return WeihnachtslaeuferOptionsFlow()
+        return DingoWeihnachtslaeuferOptionsFlow()
 
 
-class WeihnachtslaeuferOptionsFlow(OptionsFlow):
+class DingoWeihnachtslaeuferOptionsFlow(OptionsFlow):
     """Einstellungen später ändern (Zahnrad bzw. 'Konfigurieren')."""
 
     async def async_step_init(
