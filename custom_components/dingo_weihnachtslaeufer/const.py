@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import date
 
 DOMAIN = "dingo_weihnachtslaeufer"
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 SIGNAL_UPDATE = f"{DOMAIN}_update"
 

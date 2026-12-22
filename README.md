@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/Dingosworld/dingo-weihnachtslaeufer/main/custom_components/dingo_weihnachtslaeufer/brand/icon@2x.png" width="120" align="right" alt="Dingo Weihnachtsläufer">
+
 # 🎄 Dingo Weihnachtsläufer für Home Assistant
 
 > Hieß bis Version 1.0.2 „Weihnachtsläufer“. Beim Umstieg richtest du die Integration einmal neu ein, die Entitäts-IDs beginnen jetzt mit `dingo_weihnachtslaufer_`.
